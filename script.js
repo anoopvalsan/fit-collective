@@ -18,7 +18,10 @@ const ticker = document.querySelector('.ribbons');
 const tickerToggle = ticker.querySelector('.ticker-toggle');
 tickerToggle.addEventListener('click', () => {
   const paused = ticker.classList.toggle('is-paused');
-  tickerToggle.textContent = paused ? 'Resume ticker' : 'Pause ticker';
+  const label = paused ? 'Resume ticker' : 'Pause ticker';
+  tickerToggle.setAttribute('aria-label', label);
+  tickerToggle.title = label;
+  tickerToggle.querySelector('use').setAttribute('href', paused ? '#play' : '#pause');
 });
 
 const menu = document.querySelector('.menu');
