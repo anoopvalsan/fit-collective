@@ -4,7 +4,7 @@ const programs = [
 ];
 
 for (const track of document.querySelectorAll('.ribbon-track')) {
-  for (let copy = 0; copy < 4; copy += 1) {
+  for (let copy = 0; copy < 6; copy += 1) {
     const group = document.createElement('span');
     group.className = 'ribbon-group';
     group.innerHTML = programs.map(([icon, title]) =>
@@ -13,6 +13,13 @@ for (const track of document.querySelectorAll('.ribbon-track')) {
     track.append(group);
   }
 }
+
+const ticker = document.querySelector('.ribbons');
+const tickerToggle = ticker.querySelector('.ticker-toggle');
+tickerToggle.addEventListener('click', () => {
+  const paused = ticker.classList.toggle('is-paused');
+  tickerToggle.textContent = paused ? 'Resume ticker' : 'Pause ticker';
+});
 
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#nav');

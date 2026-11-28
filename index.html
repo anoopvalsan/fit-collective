@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&amp;family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -26,7 +26,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="frame" id="home">
   <header class="header wrap">
-    <a class="brand" href="#home"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#dumbbell"/></svg></span><span>FIT COLLECTIVE</span></a>
+    <a class="brand" href="#home"><img class="brand-icon" src="favicon.svg" alt="" width="40" height="40"><span class="wordmark">FIT <em>COLLECTIVE</em></span></a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main navigation">
       <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#training">Training</a><a href="#start">Get started</a>
@@ -37,7 +37,7 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">AFFORDABLE &amp; RELIABLE FITNESS</h1>
+        <h1 id="hero-title">AFFORDABLE &amp; <em>RELIABLE FITNESS</em></h1>
         <p>Expert coaching, purposeful training, and a gym for men and women.</p>
       </div>
       <div class="hero-word" aria-hidden="true">FITNESS</div>
@@ -49,14 +49,15 @@
       </div>
     </section>
 
-    <div class="ribbons" aria-hidden="true">
-      <div class="ribbon ribbon-light"><div class="ribbon-track"></div></div>
-      <div class="ribbon ribbon-blue"><div class="ribbon-track"></div></div>
+    <div class="ribbons">
+      <div aria-hidden="true" class="ribbon ribbon-light"><div class="ribbon-track"></div></div>
+      <div aria-hidden="true" class="ribbon ribbon-blue"><div class="ribbon-track"></div></div>
+      <button class="ticker-toggle" type="button">Pause ticker</button>
     </div>
 
     <section class="about wrap" id="about" aria-labelledby="about-title">
       <div class="about-grid">
-        <div class="about-mark"><p class="eyebrow" id="about-title">ABOUT FIT COLLECTIVE</p><div class="emblem"><svg class="icon" aria-hidden="true"><use href="#dumbbell"/></svg></div></div>
+        <div class="about-mark"><p class="eyebrow" id="about-title">ABOUT FIT COLLECTIVE</p><img class="about-photo" src="dumbbell-training.webp" alt="Athlete performing a dumbbell row" loading="lazy" width="720" height="1080"></div>
         <div class="about-copy">
           <p class="statement">Train smarter, move better, and get stronger. Fit Collective gives men and women a place to build confidence through expert coaching and a supportive gym community.</p>
           <div class="about-links"><a class="pill" href="#start">Find your starting point</a><p>From your first workout to your next personal best, there’s room to grow here.</p></div>
@@ -82,6 +83,7 @@
     </section>
 
     <section class="start wrap" id="start" aria-labelledby="start-title">
+      <img class="start-photo" src="gym-workout.webp" alt="" loading="lazy" width="1200" height="800">
       <svg class="icon start-icon" aria-hidden="true"><use href="#bolt"/></svg>
       <h2 id="start-title">READY TO GET STRONGER?</h2>
       <p>New to the gym? Start with personal training for help with form and a routine that fits you.</p>
@@ -89,7 +91,7 @@
     </section>
   </main>
 
-  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#dumbbell"/></svg></span>FIT COLLECTIVE</a><small>Fit Collective · A gym for men and women</small><a href="#home">Back to top</a></footer>
+  <footer class="footer wrap"><a class="brand" href="#home"><img class="brand-icon" src="favicon.svg" alt="" width="40" height="40"><span class="wordmark">FIT <em>COLLECTIVE</em></span></a><small>Fit Collective · A gym for men and women</small><a href="#home">Back to top</a></footer>
 </div>
 </body>
 </html>
